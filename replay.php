@@ -461,7 +461,7 @@
 
 		          <h2 class="display-4 display-title mt-5 mb-4 anim-1">Making the research reusable</h2>
 
-		          <p class="anim-2">After the interview rounds, I created a Claude project containing the Bullseye research corpus: 34 redacted transcripts, screeners, interview guides, and a transcript reference key.</p>
+		          <p class="anim-2">Around interview 25, the team was also conducting its own customer interviews, and I wanted everyone to have an easier way to work with the growing body of research. We ended up creating a shared Claude project containing nearly 50 redacted transcripts, screeners, interview guides, and a transcript reference key.</p>
 		        </div>
 		      </div>
 		    </div>
@@ -477,7 +477,7 @@
                       <img class="img" src="/img/items/replay-Bullseye-Customer-interviews-Claude-project.png" alt="Claude project containing Replay customer interview transcripts, screeners, interview guides, and reference materials">
                     </div>
                     <div class="legend text-left">
-                      <p class="small">The Claude project made an evidence archive, 34 Bullseye Customer Sprint interviews searchable and traceable</p>
+                      <p class="small">The Claude project as an evidence archive, nearly 50 Bullseye Customer Sprint interviews searchable and traceable</p>
                     </div>
                   </div>
                 </div>
@@ -487,7 +487,7 @@
           <!-- end of graphic -->
           <div class="row mt-4">
             <div class="col-12 col-md-9 text-left">
-			  <p class="anim-2">Rather than treating research as a static deliverable, the archive let us search across 34 redacted transcripts, revisit individual customer accounts, and trace insights back to the original conversations as new questions emerged.</p>
+			  <p class="anim-2">Rather than treating research as a static deliverable, the archive let us search across nearly 50 redacted transcripts, revisit individual customer accounts, and trace insights back to the original conversations as new questions emerged.</p>
 
 			  <p class="anim-2">For example, when exploring whether the trust gap mattered more than the volume of AI-generated code, I returned to the archive and retrieved the interview with a builder who had shipped an application for their contract workers. Her experience helped make the distinction concrete: the problem wasn't generating more code, but understanding what had broken and whether she could fix it with guidance.</p>
 
