@@ -4,9 +4,9 @@
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <!-- Page Title Here -->
-  <title>Shep product leadership and acquisition | Skipper Chong Warson</title>
+  <title>Shep: Product strategy, two pivots, and an acquisition | Skipper Chong Warson</title>
   <!-- Meta --> <!-- Page Description Here -->
-  <meta name="description" content="Shep turned off-channel consumer bookings into visible, guided trips for enterprise travel teams. I led the product and design rebuild before Flight Centre acquired the company.">
+  <meta name="description" content="How Shep moved from SMB travel tools to enterprise travel visibility, policy guidance, and duty of care, with fractional product and design leadership from Skipper Chong Warson.">
     <meta name="author" content="Skipper Chong Warson">
 <meta property="og:site_name" content="Skipper Chong Warson">
   <meta property="og:locale" content="en_US">
@@ -15,20 +15,20 @@
   <meta property="article:author" content="https://skipperchongwarson.com/">
     <meta property="article:section" content="Case study">
 <meta property="article:published_time" content="2024-09-23">
-  <meta property="article:modified_time" content="2026-09-07">
+  <meta property="article:modified_time" content="2026-12-03">
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@skippercwarson" />
   <meta name="twitter:creator" content="@skippercwarson" />
   <meta name="twitter:title" content="Shep: an enterprise pivot, a pandemic, and an acquisition • Skipper Chong Warson" />
-  <meta name="twitter:description" content="Shep turned off-channel consumer bookings into visible, guided trips for enterprise travel teams. I led the product and design rebuild before Flight Centre acquired the company." />
+  <meta name="twitter:description" content="Shep moved from SMB travel tools to enterprise travel visibility, policy guidance, and duty of care before Flight Centre acquired the company in 2021." />
   <meta name="twitter:image" content="https://skipperchongwarson.com/img/items/screenshots/shep-og.jpg" />
   <meta name="twitter:image:alt" content="Shep case study introduction beside the Shep website shown on a desktop monitor">
 
   <meta property="og:url" content="https://skipperchongwarson.com/shep/" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Shep: an enterprise pivot, a pandemic, and an acquisition • Skipper Chong Warson" />
-  <meta property="og:description" content="Shep turned off-channel consumer bookings into visible, guided trips for enterprise travel teams. I led the product and design rebuild before Flight Centre acquired the company." />
+  <meta property="og:description" content="Shep moved from SMB travel tools to enterprise travel visibility, policy guidance, and duty of care before Flight Centre acquired the company in 2021." />
   <meta property="og:image" content="https://skipperchongwarson.com/img/items/screenshots/shep-og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -101,9 +101,9 @@
                 <h6 class="display-4 display-title home-title anim-1">Fractional product & design leadership · Travel tech · 2017–2021</h6>
                 <h1>Shep (acquired)</h1>
 				<p class="anim-2 home-desc">With this work, we helped companies see and support business travel booked outside their managed travel programs, while employees kept using the consumer booking sites they preferred.</p>
-				<p class="anim-2 home-desc">We spent the first year working on the small and medium business (SMB) market. The economics were rough: small budgets, inconsistent travel, and acquisition costs the market couldn’t carry.</p>
-				<p class="anim-2 home-desc">As we learned more about the industry, we moved toward enterprise and duty of care. I translated that direction into the website and messaging, browser extension, and the product experience.</p>
-				<p class="case-meta anim-2 home-desc">By <a href="/#home">Skipper Chong Warson</a> · Published 23 Sep 2024 · Updated 7 Sep 2026</p>
+								<p class="anim-2 home-desc">We started by building for small and medium-sized businesses (SMBs), but discovered two things in 2018: the market was fragmented and expensive to reach, while larger companies were actively looking for ways to manage travel booked outside their corporate systems.</p>
+				<p class="anim-2 home-desc">We announced the move upmarket in late 2018 and completed the enterprise shift in 2019, focusing more sharply on travel visibility, policy compliance, and duty of care. As a fractional product and design leader, I helped translate that direction into the browser extension, administrative tools, website, messaging, and product experience.</p>
+				<p class="case-meta anim-2 home-desc">By <a href="/#home">Skipper Chong Warson</a> · Published 23 Sep 2024 · Updated 3 Dec 2026</p>
               </div>
             </div>
             <div class="col-12 col-md-5"> <!-- content -->
@@ -124,7 +124,7 @@
               "@id": "https://skipperchongwarson.com/shep/"
             },
             "headline": "Shep: an enterprise pivot, a pandemic, and an acquisition",
-            "description": "Shep turned off-channel consumer bookings into visible, guided trips for enterprise travel teams. As a fractional founding product and design leader, I led the product and design rebuild before Flight Centre acquired the company.",
+            "description": "Shep moved from SMB travel tools to an enterprise travel offering. As a fractional product and design leader, I helped translate that change into the browser extension, administrative tools, and product experience.",
             "image": {
               "@type": "ImageObject",
               "url": "https://skipperchongwarson.com/img/items/screenshots/shep-og.jpg",
@@ -133,7 +133,7 @@
             },
             "url": "https://skipperchongwarson.com/shep/",
             "datePublished": "2024-09-23",
-            "dateModified": "2026-09-07",
+            "dateModified": "2026-12-03",
             "inLanguage": "en-US",
             "articleSection": "Case study",
             "genre": "Case study",
@@ -226,10 +226,9 @@
 			center-v">
               <div class="wrapper"> <!-- title and description -->
                 <div class="title-desc">
-                  <h2 class="display-4 display-title mb-4 anim-1">When travel went off channel, companies lost sight of the traveler</h2>
-                  <p class="anim-2">In 2017, about 30% of business travel was booked outside company travel systems (according to <a href="https://www.phocuswire.com/business-travel-part-4-data-management-for-leakage" 
-   aria-label="PhocusWire article on business travel leakage and data management">PhocusWire</a>). An employee could book on a consumer site, and the trip might never enter the company’s travel records.</p>
-                  <p class="anim-2">Then something would go wrong: a cancellation, new vaccination requirements, or a new regulation. The company was still responsible for the traveler, but might not know where they were, what guidance they had seen, or how to reach them.</p>
+                  <h2 class="display-4 display-title mb-4 anim-1">When travel went off channel, companies could lose sight of the traveler</h2>
+                  <p class="anim-2">Even at companies with managed travel programs, employees booked roughly 30% of their trips on consumer sites. And those trips could fall outside the company’s travel records. For context, see <a href="https://www.phocuswire.com/business-travel-part-4-data-management-for-leakage" aria-label="PhocusWire article on business travel leakage and data management">PhocusWire’s coverage of travel booking leakage</a>.</p>
+                  <p class="anim-2">Then something would go wrong: a cancellation, severe weather, or a sudden travel disruption. The company was still responsible for the traveler, but might not know where they were, what guidance they had seen, or how to reach them.</p>
                   <p class="anim-2">That breakdown touched four groups:</p>
                   <ul class="content-list anim-2">
                     <li>Employees wanted to use familiar booking sites</li>
@@ -237,13 +236,13 @@
                     <li>Executives responsible for duty of care needed to find and support people during disruptions</li>
                     <li>HR teams needed a reliable way to communicate with employees in transit</li>
                   </ul>
-                  <p class="anim-2">Small and medium businesses seemed like the obvious first market. But after a year, the economics didn’t hold. Travel volume was inconsistent, budgets were thin, and customer acquisition cost too much.</p>
+                  <p class="anim-2">SMBs seemed like the obvious first market. But the fragmented, unmanaged travel market was hard to target without substantially greater sales and marketing resources. At the same time, larger companies showed interest in the technology we had already built.</p>
                 </div>
                 <!-- title and description -->
                 <div class="title-desc">
                   <h2 class="display-4 display-title mt-5 mb-4 anim-1">Meet travelers where they already book</h2>
-                  <p class="anim-2">Enterprise changed the stakes. If a traveler disappeared from the system, the company was still responsible for them.</p>
-                  <p class="anim-2">Shep could meet employees on the consumer sites they already used. The browser extension could detect an off-channel booking, show policy and health guidance at the point of booking, and give travel and duty-of-care teams enough trip data to find and support the traveler later.</p>
+                  <p class="anim-2">Enterprise companies already had managed travel programs, yet employees still booked some travel on consumer sites. Those off-channel bookings created blind spots in spending, policy compliance, and traveler safety.</p>
+                   <p class="anim-2">Shep could meet employees on the sites they already used. The browser extension could detect a booking, show relevant policy guidance at the point of purchase, and provide travel teams with information to support the traveler later. Health guidance became a more prominent application as the product evolved.</p>
 				  
 				 <div id="shep-traveler-gallery" class="case-study-gallery slider-wrapper carousel-swiper-beta" aria-label="Shep traveler experience gallery">
  				 	<div class="slider-container swiper-container">
@@ -315,7 +314,7 @@
  				 	</div>
  				 </div>
 				  
-                  <p class="anim-2"><strong>Shep had become an enterprise duty-of-care layer.</strong></p>
+                                     <p class="anim-2"><strong>The customer changed; the principle stayed the same: meet travelers where they book.</strong></p>
                 </div>
               </div>
             </div>
@@ -333,11 +332,22 @@
             <div class="col-12 col-md-9 text-left center-v">
               <div class="wrapper"> <!-- title and description -->
                 <div class="title-desc">
-                  <h2 class="display-4 display-title mb-4 anim-1">Enterprise pilots, then COVID-19</h2>
-                  <p class="anim-2">Flight Centre invested at the end of 2019. Adidas, Discovery Channel, and other companies became enterprise pilots.</p>
-				 
-                  <p class="anim-2">The pilots were meant to prove that Shep could turn off-channel bookings into visible trips. The extension needed to detect the booking, put company guidance in front of the employee, and give travel and safety teams enough information to respond when a trip went sideways.</p>
-                  <p class="anim-2">Then COVID-19 collapsed business travel and froze the pilots. The same product experience now had to carry fast-changing health and safety guidance in the context of a trip.</p>
+                                     <h2 class="display-4 display-title mb-4 anim-1">A new customer meant new product priorities</h2>
+                   <p class="anim-2">The enterprise proposition required more than new messaging. Larger travel programs needed to measure off-channel bookings, apply configurable policies, communicate with travelers, and meet stricter security requirements.</p>
+                   <p class="anim-2">During 2019, we expanded Shep's capabilities across several areas:</p>
+                   <ul class="content-list anim-2">
+                     <li><strong>Visibility:</strong> Audited historical booking leakage across more than 1,300 travel sites and published it as the Rogue Report</li>
+                     <li><strong>Policy:</strong> Dynamic hotel rate caps could be configured city by city</li>
+                     <li><strong>Communication:</strong> Custom messages delivered guidance at the point of booking</li>
+                     <li><strong>Distribution:</strong> White-labeling supported larger partners</li>
+                     <li><strong>Trust:</strong> Stronger encryption and data protection accompanied GDPR compliance work</li>
+                   </ul>
+                   <p class="anim-2">These were company-level product developments; my responsibility was translating the evolving direction into the product and design experience.</p>
+                   <h3 class="anim-2 mt-5">Enterprise pilots, then COVID-19</h3>
+                   <p class="anim-2">Flight Centre (FCM) became a reseller partner in 2018 and invested in Dec 2019. Through that and other connections, we also developed pilots with Adidas and Discovery.</p>
+                   <p class="anim-2">Our goal with the pilots was to make off-channel bookings visible, communicate policies during booking, and give travel and safety teams usable information when disruptions occurred.</p>
+                   <p class="anim-2">Then in 2020, COVID-19 ground corporate travel to a halt. We lost ALL of our customers and we scaled back the team. We also retooled the offering from booking visibility toward broader cross-site travel communication, including health, vaccine, and safety guidance.</p>
+                   <p class="anim-2">FCM, already an investor and strategic partner, continued supporting development, sharing industry expertise and customer access, while helping Shep bring its changing offer to a deeply uncertain market.</p>
 				  
 				 <div id="shep-admin-gallery" class="case-study-gallery slider-wrapper carousel-swiper-beta" aria-label="Shep administration and traveler guidance gallery">
  				 	<div class="slider-container swiper-container">
@@ -410,12 +420,12 @@
  				 </div>
 				  
                   <h3 class="anim-2 mt-5">What I led</h3>
-                  <p class="anim-2">As a fractional founding product and design leader, I led the rebuild around that job:</p>
+                                     <p class="anim-2">As a fractional product and design leader, I helped translate changing business priorities into the product experience:</p>
                   <ul class="content-list anim-2">
-                    <li>Refined the requirements around policy exceptions, health advisories, and crisis contacts</li>
-                    <li>Worked through what the extension should detect, show, and send back to the company</li>
-                    <li>Hired and directed two contract designers</li>
-                    <li>Led the extension and back-end product experience, along with the website, messaging, interaction design, and visual system</li>
+                                         <li>Defined and refined requirements around policy exceptions, health advisories, and traveler support</li>
+                     <li>Shaped what the extension detected, displayed, and reported back to travel teams</li>
+                     <li>Led the extension and administrative experiences, website, messaging, interaction design, and visual system</li>
+                     <li>Hired and directed two contract designers</li>
                   </ul>
                 </div>
               </div>
@@ -425,8 +435,8 @@
 		  <div class="row mt-4">
 		              <div class="col-12 col-md-9 text-left">
 		                <div class="title-desc">
-		                  <p class="anim-2">Shep’s product direction shifted toward helping companies find and support travelers without forcing them back into managed booking tools.</p>
-                          <p class="anim-2">I worked on that experience layer while the full-time team owned the customer relationships and broader enterprise strategy.</p>
+		                                     <p class="anim-2">The product direction shifted toward helping companies find, guide, and support travelers without forcing them back into managed booking tools.</p>
+                           <p class="anim-2">I led work on that experience layer while the full-time team owned customer relationships and the broader enterprise strategy.</p>
 		                </div>
 		              </div>
 		            </div>
@@ -453,9 +463,9 @@
               <div class="wrapper"> <!-- title and description -->
                 <div class="title-desc">
                   <h2 class="display-4 display-title mb-4 anim-1">Flight Centre acquired Shep</h2>
-                  <p class="anim-2">Flight Centre acquired Shep in December 2021, two years after its initial investment.</p>
-                  <p class="anim-2">I was part of the founding team and was paid out when the deal closed.</p>
-                  <p class="anim-2">Flight Centre cited Shep’s browser-extension technology, policy communication, health and safety guidance, sustainability, duty of care, and cross-site data. My work covered the browser extension, policy and health guidance, admin tooling, website, and messaging.</p>
+                                     <p class="anim-2">FCM first partnered with Shep in 2018, made a strategic investment in Dec 2019, and worked closely with the team through the travel downturn. Shep’s technology was already integrated into their product efforts, and the partnership gave the team industry guidance, customer access, and development support.</p>
+                   <p class="anim-2">We eventually exceeded our pre-pandemic customer count and revenue, even as longer sales cycles, constrained travel budgets, and limited team resources made independent growth difficult.</p>
+                   <p class="anim-2">FCM acquired Shep in Dec 2021 after roughly two years of close collaboration. Joining FCM offered the resources and distribution to scale Shep’s cross-site policy communication, health guidance, and traveler-support capabilities. My contributions covered the browser extension, administrative tools, guidance experience, website, and messaging.</p>
                 </div>
               </div>
             </div>
@@ -465,7 +475,6 @@
       </div> <!-- End of section wrapper -->
     </div> <!-- End of impact section -->
     <!-- Begin of conclusion section -->
-	<!-- Begin of conclusion section -->
 	<div class="section section-contact fp-auto-height-responsive no-slide-arrows" data-section="conclusion">
 	  <div class="section-cover-full fit bg-color"></div>
 
@@ -478,7 +487,8 @@
 	          <div class="title-desc">
 	            <div class="anim-2">
 	              <h2 class="display-4 display-title">The product followed the customer</h2>
-	              <p class="anim-2">The first market didn’t work. The behavior did. Employees were still going to book where they wanted, and their employers were still responsible when something went wrong. We stopped trying to change that behavior and built around it.</p>
+	                            <p class="anim-2">The first market wasn't sustainable, but the underlying problem was real. Employees continued booking outside corporate systems, while employers needed visibility, policy compliance, and ways to keep travelers safe.</p>
+              <p class="anim-2">Moving to enterprise changed the proposition and the capabilities Shep needed to deliver. COVID forced another adaptation, extending the technology beyond booking management into broader travel communication.</p>
 	            </div>
 	          </div>
 	        </div>
@@ -487,8 +497,8 @@
 	      <div class="row mt-4">
 	        <div class="col-12 col-md-9">
 	          <figure class="case-study-figure">
-	            <img src="/img/items/shep-team-2018.webp" alt="The Shep team in 2018 after work">
-	            <figcaption>The whole team one late afternoon in Austin, Texas after a half day working jam and shooting headshots</figcaption>
+	            <img src="/img/items/shep-team-2018.webp" alt="Members of the Shep team together in Austin, Texas, in 2018">
+	            <figcaption>The team in Austin, Texas, after a half-day working session and headshot shootin 2018</figcaption>
 	          </figure>
 	        </div>
 	      </div>
@@ -496,7 +506,8 @@
 	      <div class="row">
 	        <div class="col-12 col-lg-6">
 	          <div class="title-desc">
-	            <p class="anim-2">Shep met that behavior where it already happened. My part was rebuilding the product so companies could see off-channel trips, get guidance in front of travelers, and respond when something went wrong.</p>
+	                        <p class="anim-2">My contribution was helping translate those changing priorities into product and design work: making off-channel trips visible, putting relevant guidance in front of travelers, and helping companies respond when plans changed.</p>
+							<p class="anim-2">Incredibly proud of what we built.</p>
 	          </div>
 	        </div>
 	      </div>
