@@ -116,7 +116,6 @@
 				    {
 				      "@type": "ProfilePage",
 				      "@id": "https://skipperchongwarson.com/#profile",
-				      "dateModified": "2026-10-05",
 				      "url": "https://skipperchongwarson.com/",
 				      "name": "Skipper Chong Warson",
 				      "mainEntity": {
