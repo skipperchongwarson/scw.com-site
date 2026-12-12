@@ -4,9 +4,9 @@
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8">
   <!-- Page Title Here -->
-  <title>Karmascore customer discovery & AI product design | Skipper Chong Warson</title>
+  <title>Karmascore: Product strategy &amp; AI-assisted product design | Skipper Chong Warson</title>
   <!-- Meta --> <!-- Page Description Here -->
-  <meta name="description" content="Fractional product leadership for Karmascore: two Bullseye Customer directions, mobile UX improvements, and an AI proof of concept exploring reflection through conversation, existing memories, and conversational memory creation.">
+  <meta name="description" content="Fractional product leadership at Karmascore: customer discovery, product priorities, mobile UX, and a conversational AI proof of concept designed using Claude Code and Figma MCP.">
     <meta name="author" content="Skipper Chong Warson">
 <meta property="og:site_name" content="Skipper Chong Warson">
   <meta property="og:locale" content="en_US">
@@ -21,15 +21,15 @@
 <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@skippercwarson" />
   <meta name="twitter:creator" content="@skippercwarson" />
-  <meta name="twitter:title" content="Karmascore: customer discovery and conversational AI product design • Skipper Chong Warson" />
-  <meta name="twitter:description" content="Fractional product leadership for Karmascore: two Bullseye Customer directions, mobile UX improvements, and an AI proof of concept exploring reflection through conversation, existing memories, and conversational memory creation." />
+  <meta name="twitter:title" content="Karmascore: product strategy and AI-assisted product design • Skipper Chong Warson" />
+  <meta name="twitter:description" content="Fractional product leadership at Karmascore: customer discovery, product priorities, mobile UX, and a conversational AI proof of concept designed using Claude Code and Figma MCP." />
   <meta name="twitter:image" content="https://skipperchongwarson.com/img/items/screenshots/karmascore-og.jpg" />
   <meta name="twitter:image:alt" content="Karmascore customer discovery and Karmie conversational AI interface designs">
 
   <meta property="og:url" content="https://skipperchongwarson.com/karmascore/" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Karmascore: customer discovery and conversational AI product design • Skipper Chong Warson" />
-  <meta property="og:description" content="Fractional product leadership for Karmascore: two Bullseye Customer directions, mobile UX improvements, and an AI proof of concept exploring reflection through conversation, existing memories, and conversational memory creation." />
+  <meta property="og:title" content="Karmascore: product strategy and AI-assisted product design • Skipper Chong Warson" />
+  <meta property="og:description" content="Fractional product leadership at Karmascore: customer discovery, product priorities, mobile UX, and a conversational AI proof of concept designed using Claude Code and Figma MCP." />
   <meta property="og:image" content="https://skipperchongwarson.com/img/items/screenshots/karmascore-og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -102,9 +102,9 @@
               <div class="title-desc">
                 <h6 class="display-4 display-title home-title anim-1">Chief product officer (fractional) · Relationship wellness · Jun 2025–Oct 2026</h6>
                 <h1>Karmascore</h1>
-                <p class="anim-2 home-desc">This is a woman-founded wellness startup built around a question: Am I making the right emotional investments in my relationships? Its iOS and Android apps allow people to record experiences, rate how those experiences made them feel, and track patterns in their personal relationships over time.</p>
+                <p class="anim-2 home-desc">This is a woman-founded wellness startup built around one main question: Am I making the right emotional investments in my relationships? Its iOS and Android apps allow people to record experiences, rate how those experiences made them feel, and track patterns in their personal relationships over time.</p>
                 <p class="anim-2 home-desc">As fractional chief product officer, I worked with the founding team to get more specific about who the product was for, what value people were getting from it, and what that meant for product development. The work spanned two rounds of customer discovery and a full UX pass on the existing mobile experience.</p>
-                <p class="anim-2 home-desc">I also designed Karmie, a conversational AI proof of concept based on an idea from Paula, Karmascore's founder. Using Claude Code connected to Figma through MCP, I explored a new way for people to interact with the product and a different way of designing it.</p>
+                <p class="anim-2 home-desc">I also designed Karmie, a conversational AI proof of concept based on an idea from Paula, Karmascore's founder. Using Claude Code connected to Figma through MCP, I designed a new way for people to interact with the product and a different way of making it.</p>
 				<p class="case-meta anim-2 home-desc">By <a href="/#home">Skipper Chong Warson</a> · Published 09 Dec 2026</p>
               </div>
             </div>
@@ -125,8 +125,8 @@
               "@type": "WebPage",
               "@id": "https://skipperchongwarson.com/karmascore/"
             },
-            "headline": "Karmascore: customer discovery and conversational AI product design",
-            "description": "Fractional product leadership for Karmascore: two Bullseye Customer directions, mobile UX improvements, and an AI proof of concept exploring reflection through conversation, existing memories, and conversational memory creation.",
+			"headline": "Karmascore: product strategy and AI-assisted product design",
+			"description": "Fractional product leadership at Karmascore: customer discovery, product priorities, mobile UX, and a conversational AI proof of concept designed using Claude Code and Figma MCP.",
             "image": {
               "@type": "ImageObject",
               "url": "https://skipperchongwarson.com/img/items/screenshots/karmascore-og.jpg",
@@ -242,8 +242,8 @@
           <div class="col-12 col-md-9 text-left">
             <div class="title-desc">
               <h2 class="display-4 display-title mb-4 anim-1">Who needs to keep track of their relationships?</h2>
-			  <p class="anim-2">I started by identifying what we didn't yet know about the customer and the product. How were people managing their relationships without Karmascore? What did a healthy relationship even mean? Was someone trying to understand a new relationship the same as someone tired of being the only one who remembered birthdays?</p>
-			  <p class="anim-2">We prioritized those questions before getting into customer hypotheses. Understanding how people already approached their relationships and what they considered a healthy relationship came ahead of questions about specific product capabilities.</p>
+			  <p class="anim-2">We started things off by identifying what we didn't yet know about the customer and the product which had been in-market for about a year. How were people managing their relationships without Karmascore? What did a healthy relationship even mean? Was someone trying to understand a new relationship the same as someone tired of being the only one who remembered calendar occasions?</p>
+			  <p class="anim-2">We prioritized those questions as a team before getting into customer hypotheses. Understanding how people already approached their relationships and what they considered a healthy relationship came ahead of questions about specific product features/capabilities.</p>
             </div>
           </div>
         </div>
@@ -319,9 +319,9 @@
           <div class="col-12 col-md-9 text-left">
             <div class="title-desc">
 			  <h2 class="display-4 display-title mt-5 mb-4 anim-1">The first customer hypotheses</h2>
-			  <p class="anim-2">Our initial Bullseye Customer one-liners explored college students navigating relationships, young adults going through life transitions, and students becoming more intentional about who gets their time and energy.</p>
+			  <p class="anim-2">Our initial Bullseye Customer one-liners explored college students navigating relationships, young adults going through life transitions, and students becoming more intentional about who gets their energy and time.</p>
 			  <p class="anim-2">As I've done with other teams, I used the Bullseye Customer one-liner to get specific about five things: who the customer might be, where to find them, what prompts them to act, what they're doing instead, and what better looks like for them.</p>
-			  <p class="anim-2">We conducted two rounds of customer interviews, with a handful of interviews in each. Members of the founding team joined live or watched the recordings. I've included one representative customer story from each round to illustrate how the hypotheses evolved.</p>
+			  <p class="anim-2">We conducted two rounds of customer interviews with a handful of interviews in each. Members of the founding team either joined live or watched the recordings later. I've included one representative customer story from each round to illustrate what we learned and how the hypotheses evolved.</p>
             </div>
           </div>
         </div>
@@ -338,10 +338,10 @@
           <div class="col-12 col-md-9 text-left">
             <div class="title-desc">
               <h2 class="display-4 display-title mt-5 mb-4 anim-1">The value was in writing it down</h2>
-			  <p class="anim-2">One interview from the first round illustrates a distinction that mattered to the product. It was with a college student who had been using Karmascore for about a year. She liked scrapbooking and used Snapchat Memories and her phone's notes app to remember things. But those weren't the only reasons she used Karmascore.</p>
-			  <p class="anim-2">While recording nights out with friends, she began noticing that many of the moments she hadn't enjoyed involved the same person. She talked it over with her other friends, and together they had a conversation with the friend in question. They learned that she was going through something she hadn't shared openly. And over the following months, the friendship improved.</p>
-			  <p class="anim-2">What struck me was that she didn't necessarily need to revisit her memories to get value from the app. The act of recording them made her stop and reflect on what had happened.</p>
-			  <p class="anim-2">That first round helped us refine the customer direction into three hypotheses: undergraduates questioning a romantic relationship, navigating tension in a close friend group, or trying to remember the experiences behind the photos they'd already saved. Rather than treating college students as a single audience, we could begin to distinguish them by the situations that might bring them to the product and what they hoped to accomplish.</p>
+			  <p class="anim-2">More than the others, one interview in particular illustrates an important distinction. It was with a college student who had been using Karmascore for about a year. She enjoyed scrapbooking and used Snapchat Memories and Notes on her phone to remember things. But those weren't the only reasons she used Karmascore.</p>
+			  <p class="anim-2">While recording nights out with friends, she began noticing that many of the moments she hadn't enjoyed involved the same person. She talked it over with her other friends, and together they had a conversation with the friend in question. They learned that she was going through something she hadn't shared openly. And after learning this information over the following months, the friendship improved.</p>
+			  <p class="anim-2">What struck me was that she didn't necessarily need to revisit her memories to arrive at this insight. The act of recording them made her stop and reflect on what had happened. And then a straight ahead conversation with her other friends helped to uncover a new truth.</p>
+			  <p class="anim-2">That first round helped us refine the customer direction into three hypotheses to test: undergraduates questioning a romantic relationship, navigating tension in a close friend group, or trying to remember the experiences behind the photos they'd already saved. Rather than treating college students as a single audience, we could begin to distinguish them by the situations that might bring them to the product and what they hoped to do.</p>
             </div>
           </div>
         </div>
@@ -366,9 +366,9 @@
           <div class="col-12 col-md-9 text-left">
             <div class="title-desc">
               <h2 class="display-4 display-title mb-4 anim-1">A second way into the product</h2>
-              <p class="anim-2">The original plan was to test with something close to the existing app, so after the first round of interviews Emily Grush, the original designer, and I started with small fixes to the mobile experience. Enough patching raised a bigger question: did the app need to be redone to current iOS and Android standards? We decided it needed a fast UX pass that followed included a typographic reset and a new bottom navigation.</p>
-              <p class="anim-2">The existing product offered a structured way to record an experience: who it was with, when it happened, what happened, and how it made someone feel. That remained useful for people who already knew what they wanted to document. We brought the media piece upfront tho.</p>
-              <p class="anim-2">Karmie started as Paula's idea. I approached it as a second way into the product for people who wanted to talk through a situation before deciding what to record. This built on something we'd heard a few times in the first round of interviews: part of the value came from stopping to think about what had happened. The primary action could offer both paths: create a memory or chat with Karmie.</p>
+              <p class="anim-2">The original plan was to test with something close to the existing app, so after the first round of interviews <a href="https://www.emilygportfolio.com/karmascore" title="Emily Grush — Karmascore design portfolio">Emily Grush</a>, the original designer, and I started with small fixes to the app experience. Enough patching raised a bigger question: did the app need to be redone to current iOS and Android standards? We decided it needed a fast UX pass that followed included a typographic reset and a new bottom navigation.</p>
+              <p class="anim-2">The existing product offered a structured way to record an experience: who it was with, when it happened, what happened, and how it made someone feel. That remained useful for people who already knew what they wanted to document. We brought adding media (from the photo library, camera, or files) upfront though.</p>
+              <p class="anim-2">Karmie started as Paula's idea. I approached it as a second way into the product for people who wanted to talk through a situation before deciding what to record. This built on something we'd heard a few times in the first round of interviews: part of the value came from stopping to think about what had happened. The primary action could offer both paths — create a memory or chat with Karmie.</p>
             </div>
           </div>
         </div>
@@ -430,7 +430,7 @@
             <div class="title-desc">
 			  <h2 class="display-4 display-title mt-5 mb-4 anim-1">From conversation to a new memory</h2>
 			  <p class="anim-2">Karmascore already had something a generic chatbot wouldn't have: someone's own record of their experiences with other people and how those experiences made them feel.</p>
-			  <p class="anim-2">I designed the conversational experience around the notion of reflection rather than relationship coaching. People could begin with an intention, a specific person, or an open-ended message, with explicit language about the limits of AI and control over what they shared.</p>
+			  <p class="anim-2">I framed the conversational experience around the notion of reflection rather than relationship coaching. People could begin with an intention, a specific person, or an open-ended message, with explicit language about the limits of AI and control over what they shared.</p>
 			  <p class="anim-2">In the scenario shown below, someone feels they're always the one making plans with their partner. Follow-up prompts establish context before any interpretations are generated. With the user's agreement, relevant memories appear alongside a tentative AI-generated observation. The user considers those experiences, articulates what they want to be different, and recalls a recent night in, one their partner planned.</p>
 			  <p class="anim-2">The design also accommodates photos, files, and camera input. The person can turn the experience they've described and an attached photo into a draft memory, supply a title and description, and review it before saving. Attaching a photo does not automatically create a memory, not yet anyway.</p>
 			  <p class="anim-2">That completes the proposed loop: recorded experiences inform reflection and reflection informs what someone chooses to record next. The person's interpretation and relationship decisions remain their own.</p>
@@ -530,8 +530,8 @@
           <div class="col-12 col-md-9 text-left">
             <div class="title-desc">
               <h2 class="display-4 display-title mt-5 mb-4 anim-1">Designing an AI experience using AI</h2>
-			  <p class="anim-2">A bit meta, but I started in Figma, reworking the bottom navigation and designing three foundational screens: the entry point into Karmie, the conversational start screen, and an exchange that incorporated previously recorded memories.</p>
-			  <p class="anim-2">Using the Figma Model Context Protocol (MCP) server, I pointed Claude Code at those three frames and at the components in Karmascore's design system, which Emily had built before I joined. Her components and my frames gave it the visual language, interaction patterns, and conversational conventions to build from. I gave it direction for the rest of the experience.</p>
+			  <p class="anim-2">The title's a bit meta, but I started in Figma, reworking the bottom navigation and designing three foundational screens: the entry point into Karmie, the conversational start screen, and an exchange that incorporated previously recorded memories.</p>
+			  <p class="anim-2">Using the Figma MCP server, I pointed Claude Code at those three frames and at the components in Karmascore's design system, which Emily had built before I joined. Her components and my frames gave it the visual language, interaction patterns, and conversational conventions to build from. I gave it direction for the rest of the experience.</p>
               
             </div>
           </div>
@@ -631,7 +631,7 @@
                 <div class="anim-2">
                   <h2 class="display-4 display-title">Where it landed</h2>
 				  <p class="anim-2">The work took a different route than we'd originally planned. We had expected to test with something close to the existing app. Instead, a round of patching became a full UX pass with a first draft of Karmie on the side.</p>
-				  <p class="anim-2">Paula loved the Karmie proof of concept, though it remains a set of seven storyboards as opposed to a live implementation with no implementation planned. One of the interviews in our second round echoed the conversational behavior we'd designed for. Both the second customer direction and the broader uses of AI remained exploratory as of October 2026.</p>
+				  <p class="anim-2">Paula loved the Karmie proof of concept — though it remains a set of seven storyboards (read: no live implementation). Funny that one of the interviews in our second round echoed the conversational behavior we'd designed for. Both the second customer direction and the broader uses of AI remained exploratory as of October 2026.</p>
 				  <p class="anim-2">My work as fractional CPO spanned customer definition, product prioritization, and hands-on execution. We got more specific about who might need Karmascore and why, explored how AI might extend the value of the existing product, and experimented with how AI could change the way we design the product.</p>
 </div>
               </div>

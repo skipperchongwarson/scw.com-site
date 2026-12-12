@@ -264,7 +264,7 @@
               </div>
 
 			 <!-- an item -->
-			               <div class="col" data-category="product-design">
+			               <div class="col" data-category="customer-discovery product-design">
 			                 <div class="item media media-project">
 
 			                   <a
