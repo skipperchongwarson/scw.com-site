@@ -268,13 +268,11 @@
 			                 <div class="item media media-project">
 
 			                   <a
-			                     class="media-project-link"
-			                     href="https://www.karmascoreapp.com/"
-			                     aria-label="Visit the Karmascore website (case study coming soon)"
+			                     class="media-project-link" href="/karmascore/" aria-label="Read the Karmascore case study around two Bullseye Customer hypotheses plus building out an AI chatbot using Claude Code via the Figma MCP"
 			                   >
 			                     <div class="media-img">
 
-			                       <img src="img/items/karmascore-thumb.png" alt="Tablet mockups of the Karmascore app, showing a relationship dashboard with a top-relationship score, memories logged, and a memory streak, plus a feed of recent memories" loading="lazy" width="1200" height="1200">
+			                       <img src="img/items/karmascore-thumb.webp" alt="Tablet mockups of the Karmascore app, showing a relationship dashboard with a top-relationship score, memories logged, and a memory streak, plus a feed of recent memories" loading="lazy" width="1200" height="1200">
 
 			                       <div class="media-body">
 			                         <h3>Karmascore</h3>
@@ -282,7 +280,7 @@
 
 			                       <div class="media-footer">
 			                         <span class="btn btn-underline btn-primary">
-			                           <span class="text">Visit website</span>
+			                           <span class="text">Read more</span>
 			                         </span>
 			                       </div>
 
@@ -290,7 +288,7 @@
 			                   </a>
 
 			                   <p class="media-meta">
-			                     Fractional product leadership & design strategy · Wellness · Jun 2025–Oct 2026</p>
+			                     Chief product officer (fractional) · Relationship wellness · Jun 2025–Oct 2026</p>
 
 			                 </div>
 			               </div>
