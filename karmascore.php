@@ -600,14 +600,39 @@
         <div class="row mt-4">
           <div class="col-12 col-md-9 text-left">
             <div class="table-responsive anim-2">
-              <table class="table replay-hypothesis-table">
-                <thead><tr><th scope="col">First customer direction</th><th scope="col">Second customer direction</th></tr></thead>
-                <tbody>
-                  <tr><td>Understanding my relationships</td><td>Understanding myself</td></tr>
-                  <tr><td>Photos, Snapchat Memories, and phone notes</td><td>Journals, therapeutic writing, phone notes, and ChatGPT</td></tr>
-                  <tr><td>Recognizing patterns and making relationship decisions</td><td>Retrieving experiences, reflecting, and developing self-trust</td></tr>
-                </tbody>
-              </table>
+
+			  <table class="table replay-hypothesis-table">
+			    <thead>
+			      <tr>
+			        <th scope="col"></th>
+			        <th scope="col">First customer direction</th>
+			        <th scope="col">Second customer direction</th>
+			      </tr>
+			    </thead>
+			    <tbody>
+			      <tr>
+			        <th scope="row">Primary motivation</th>
+			        <td>Understanding my relationships</td>
+			        <td>Understanding myself through my experiences</td>
+			      </tr>
+			      <tr>
+			        <th scope="row">Existing practices</th>
+			        <td>Scrapbooking, Snapchat Memories, phone notes</td>
+			        <td>Therapy, support groups, phone notes, ChatGPT</td>
+			      </tr>
+			      <tr>
+			        <th scope="row">Observed value</th>
+			        <td>Recognizing recurring relationship patterns through recording experiences</td>
+			        <td>Preserving meaningful memories and being able to retrieve them later</td>
+			      </tr>
+			      <tr>
+			        <th scope="row">Opportunity to explore</th>
+			        <td>Reflection and relationship decisions</td>
+			        <td>Personal reflection and memory retrieval</td>
+			      </tr>
+			    </tbody>
+			  </table>
+              
             </div>
             <p class="anim-2">The six one-liners gave us more specific customer hypotheses to recruit against and test. They were not proven customer segments. One remaining question was whether the situations we identified would prompt someone to seek out the product in the first place, or primarily explain the value they found after adoption.</p>
           </div>
