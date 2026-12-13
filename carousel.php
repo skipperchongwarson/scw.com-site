@@ -11,7 +11,7 @@ $carouselProjects = [
   [
     'id' => 'karmascore',
     'href' => '/karmascore/',
-    'img' => '/img/items/karmascore-thumb.webp',
+    'img' => '/img/items/karmascore-project.webp',
     'alt' => 'Karmascore relationship wellness app',
     'meta' => 'Chief product officer (fractional) · Relationship wellness · Jun 2025–Oct 2026',
     'title' => 'Karmascore',
