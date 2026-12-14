@@ -103,7 +103,7 @@
                 <h6 class="display-4 display-title home-title anim-1">Chief product officer (fractional) · Relationship wellness · Jun 2025–Oct 2026</h6>
                 <h1>Karmascore</h1>
                 <p class="anim-2 home-desc">This is a woman-founded wellness startup built around one main question: Am I making the right emotional investments in my relationships? Its iOS and Android apps allow people to record experiences, rate how those experiences made them feel, and track patterns in their personal relationships over time.</p>
-                <p class="anim-2 home-desc">As fractional chief product officer, I worked with the founding team to get more specific about who the product was for, what value people were getting from it, and what that meant for product development. The work spanned two rounds of customer discovery and a full UX pass on the existing mobile experience.</p>
+                <p class="anim-2 home-desc">After some initial traction, downloads weren't as strong as they'd been at launch, and the team wanted more customers to convert from free to paid. I joined as fractional chief product officer to get the product strategy in order while the existing designer continued working on the UX/UI. My work spanned customer definition, product prioritization, two rounds of customer discovery, and a full UX pass on the existing mobile experience.</p>
                 <p class="anim-2 home-desc">I also designed Karmie, a conversational AI proof of concept based on an idea from Paula, Karmascore's founder. Using Claude Code connected to Figma through MCP, I designed a new way for people to interact with the product and a different way of making it.</p>
 				<p class="case-meta anim-2 home-desc">By <a href="/#home">Skipper Chong Warson</a> · Published 09 Dec 2026</p>
               </div>
@@ -242,8 +242,9 @@
           <div class="col-12 col-md-9 text-left">
             <div class="title-desc">
               <h2 class="display-4 display-title mb-4 anim-1">Who needs to keep track of their relationships?</h2>
-			  <p class="anim-2">We started things off by identifying what we didn't yet know about the customer and the product which had been in-market for about a year. How were people managing their relationships without Karmascore? What did a healthy relationship even mean? Was someone trying to understand a new relationship the same as someone tired of being the only one who remembered calendar occasions?</p>
-			  <p class="anim-2">We prioritized those questions as a team before getting into customer hypotheses. Understanding how people already approached their relationships and what they considered a healthy relationship came ahead of questions about specific product features/capabilities.</p>
+			  <p class="anim-2">Karmascore had been in market for about a year. The team had built a number of features and had some working assumptions about who liked the product, particularly women aged 18–34. We'd also discussed applications outside personal relationship wellness, including a CRM for hairdressers. There were several plausible directions, but who should we actually market the product to?</p>
+			  <p class="anim-2">We started by identifying what we didn't yet know. How were people managing their relationships without Karmascore? What did a healthy relationship even mean? Was someone trying to understand a new relationship the same as someone tired of being the only one who remembered calendar occasions?</p>
+			  <p class="anim-2">We'd talked about things like contempt as an indicator of an unhealthy relationship, but we also wanted to understand how customers themselves thought about the health of their relationships. As a team, we prioritized learning about people's existing behaviors and what they considered a healthy relationship ahead of questions about specific product features.</p>
             </div>
           </div>
         </div>
@@ -319,7 +320,7 @@
           <div class="col-12 col-md-9 text-left">
             <div class="title-desc">
 			  <h2 class="display-4 display-title mt-5 mb-4 anim-1">The first customer hypotheses</h2>
-			  <p class="anim-2">Our initial Bullseye Customer one-liners explored college students navigating relationships, young adults going through life transitions, and students becoming more intentional about who gets their energy and time.</p>
+			  <p class="anim-2">Rather than defining the customer solely by age and gender, we wanted to understand what was happening in someone's life that might give them a reason to seek out a product like Karmascore. Our initial Bullseye Customer one-liners explored college students navigating relationships, young adults going through life transitions, and students becoming more intentional about who gets their energy and time.</p>
 			  <p class="anim-2">As I've done with other teams, I used the Bullseye Customer one-liner to get specific about five things: who the customer might be, where to find them, what prompts them to act, what they're doing instead, and what better looks like for them.</p>
 			  <p class="anim-2">We conducted two rounds of customer interviews with a handful of interviews in each. Members of the founding team either joined live or watched the recordings later. I've included one representative customer story from each round to illustrate what we learned and how the hypotheses evolved.</p>
             </div>
@@ -366,7 +367,7 @@
           <div class="col-12 col-md-9 text-left">
             <div class="title-desc">
               <h2 class="display-4 display-title mb-4 anim-1">A second way into the product</h2>
-              <p class="anim-2">The original plan was to test with something close to the existing app, so after the first round of interviews <a href="https://www.emilygportfolio.com/karmascore" title="Emily Grush — Karmascore design portfolio">Emily Grush</a>, the original designer, and I started with small fixes to the app experience. Enough patching raised a bigger question: did the app need to be redone to current iOS and Android standards? We decided it needed a fast UX pass that followed included a typographic reset and a new bottom navigation.</p>
+              <p class="anim-2">The original plan was to test with something close to the existing app, so after the first round of interviews <a href="https://www.emilygportfolio.com/karmascore" title="Emily Grush — Karmascore design portfolio">Emily Grush</a>, the original designer, and I started with small fixes to the app experience. Enough patching raised a bigger question: did the app need to be redone to current iOS and Android standards? We decided it needed a fast UX pass, including a typographic reset and a new bottom navigation.</p>
               <p class="anim-2">The existing product offered a structured way to record an experience: who it was with, when it happened, what happened, and how it made someone feel. That remained useful for people who already knew what they wanted to document. We brought adding media (from the photo library, camera, or files) upfront though.</p>
               <p class="anim-2">Karmie started as Paula's idea. I approached it as a second way into the product for people who wanted to talk through a situation before deciding what to record. This built on something we'd heard a few times in the first round of interviews: part of the value came from stopping to think about what had happened. The primary action could offer both paths — create a memory or chat with Karmie.</p>
             </div>
@@ -634,7 +635,7 @@
 			  </table>
               
             </div>
-            <p class="anim-2">The six one-liners gave us more specific customer hypotheses to recruit against and test. They were not proven customer segments. One remaining question was whether the situations we identified would prompt someone to seek out the product in the first place, or primarily explain the value they found after adoption.</p>
+            <p class="anim-2">The six one-liners gave us more specific customer hypotheses to recruit against and test. They were not proven customer segments. One remaining question was whether the situations we identified would give someone a reason to seek out and pay for Karmascore, or primarily explain the value they found after adoption.</p>
           </div>
         </div>
         </div>
@@ -657,7 +658,7 @@
                   <h2 class="display-4 display-title">Where it landed</h2>
 				  <p class="anim-2">The work took a different route than we'd originally planned. We had expected to test with something close to the existing app. Instead, a round of patching became a full UX pass with a first draft of Karmie on the side.</p>
 				  <p class="anim-2">Paula loved the Karmie proof of concept — though it remains a set of seven storyboards (read: no live implementation). Funny that one of the interviews in our second round echoed the conversational behavior we'd designed for. Both the second customer direction and the broader uses of AI remained exploratory as of October 2026.</p>
-				  <p class="anim-2">My work as fractional CPO spanned customer definition, product prioritization, and hands-on execution. We got more specific about who might need Karmascore and why, explored how AI might extend the value of the existing product, and experimented with how AI could change the way we design the product.</p>
+				  <p class="anim-2">I came in to help get the product strategy in order. We moved from broad demographic assumptions and a number of possible applications to six more specific customer hypotheses organized around two different motivations. Along the way, my work as fractional CPO expanded from customer definition and product prioritization to hands-on product design, exploring both how AI might extend the value of Karmascore and how it might change the way we design the product.</p>
 </div>
               </div>
             </div>
