@@ -322,7 +322,7 @@
 			  <h2 class="display-4 display-title mt-5 mb-4 anim-1">The first customer hypotheses</h2>
 			  <p class="anim-2">Rather than defining the customer solely by age and gender, we wanted to understand what was happening in someone's life that might give them a reason to seek out a product like Karmascore. Our initial Bullseye Customer one-liners explored college students navigating relationships, young adults going through life transitions, and students becoming more intentional about who gets their energy and time.</p>
 			  <p class="anim-2">As I've done with other teams, I used the Bullseye Customer one-liner to get specific about five things: who the customer might be, where to find them, what prompts them to act, what they're doing instead, and what better looks like for them.</p>
-			  <p class="anim-2">We conducted two rounds of customer interviews with a handful of interviews in each. Members of the founding team either joined live or watched the recordings later. I've included one representative customer story from each round to illustrate what we learned and how the hypotheses evolved.</p>
+			  <p class="anim-2">We conducted two rounds of customer interviews for each hypothesis with a handful of interviews in each. Members of the founding team either joined live or watched the recordings later. I've included one representative customer story below from each round to illustrate what we learned and how the hypotheses evolved.</p>
             </div>
           </div>
         </div>
