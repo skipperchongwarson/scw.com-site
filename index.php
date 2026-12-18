@@ -126,6 +126,7 @@
 				      "@type": "Person",
 				      "@id": "https://skipperchongwarson.com/#person",
 				      "name": "Skipper Chong Warson",
+				      "alternateName": "Skipper",
 				      "url": "https://skipperchongwarson.com/",
 				      "email": "iam@skipperchongwarson.com",
 				      "image": "https://skipperchongwarson.com/img/Skipper-headshot.jpg",
@@ -133,10 +134,19 @@
 				      "description": "Skipper Chong Warson uses product strategy, service design, and customer evidence to help teams make clearer decisions about what to build, who it’s for, and how it should work.",
 				      "workLocation": {
 				        "@type": "Place",
-				        "name": "San Francisco Bay Area, California, United States"
+				        "name": "Marin County, San Francisco Bay Area, California, United States"
+				      },
+				      "address": {
+				        "@type": "PostalAddress",
+				        "addressLocality": "Marin County",
+				        "addressRegion": "CA",
+				        "addressCountry": "US"
 				      },
 				      "worksFor": {
 				        "@id": "https://howthisworks.co/#organization"
+				      },
+				      "spouse": {
+				        "@id": "https://www.howthisworks.show/#laura-clifton"
 				      },
 				      "knowsAbout": [
 				        "Product strategy",
@@ -153,8 +163,18 @@
 				        "https://www.linkedin.com/in/skipperchongwarson/",
 				        "https://skipperchongwarson.medium.com/",
 				        "https://speakerdeck.com/skipperchong",
-				        "https://www.instagram.com/skipperchong/"
+				        "https://www.instagram.com/skipperchong/",
+				        "https://www.howthisworks.show/hosts/skipper-chong-warson"
 				      ]
+				    },
+				    {
+				      "@type": "Person",
+				      "@id": "https://www.howthisworks.show/#laura-clifton",
+				      "name": "Laura Clifton",
+				      "url": "https://www.howthisworks.show/hosts/laura-clifton",
+				      "spouse": {
+				        "@id": "https://skipperchongwarson.com/#person"
+				      }
 				    },
 				    {
 				      "@type": "Organization",
@@ -166,7 +186,37 @@
 				        "@id": "https://skipperchongwarson.com/#person"
 				      },
 				      "sameAs": [
-				        "https://www.youtube.com/@HowThisWorksco"
+				        "https://www.youtube.com/@HowThisWorksco",
+				        "https://www.linkedin.com/company/how-this-works-co/",
+				        "https://www.howthisworks.show/"
+				      ]
+				    },
+				    {
+				      "@type": "PodcastSeries",
+				      "@id": "https://www.howthisworks.show/#podcast",
+				      "name": "The How This Works show",
+				      "url": "https://www.howthisworks.show/",
+				      "webFeed": "https://www.howthisworks.show/rss",
+				      "description": "Podcast exploring what people actually do all day, hosted primarily by Skipper Chong Warson (34 episodes) with co-host Laura Clifton (1 episode).",
+				      "publisher": {
+				        "@id": "https://howthisworks.co/#organization"
+				      },
+				      "author": {
+				        "@id": "https://skipperchongwarson.com/#person"
+				      },
+				      "contributor": [
+				        {
+				          "@type": "Role",
+				          "roleName": "Co-host (1 episode)",
+				          "contributor": {
+				            "@id": "https://www.howthisworks.show/#laura-clifton"
+				          }
+				        }
+				      ],
+				      "sameAs": [
+				        "https://www.howthisworks.show/",
+				        "https://podcasts.apple.com/us/podcast/how-this-works/id1540804440",
+				        "https://open.spotify.com/show/2Pq0rdrdoW3SeM89xzL6WH"
 				      ]
 				    },
 				    {

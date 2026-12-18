@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <!-- Page Title Here -->
   <title>Speaker bio and headshot • Skipper Chong Warson</title>
-  <meta name="description" content="Short, medium, and long bios for Skipper Chong Warson, a product and design leader, strategist, facilitator, and founder of How This Works co, plus a downloadable headshot.">
+  <meta name="description" content="Speaker bios and headshot for Skipper Chong Warson, a product/design strategist who helps early stage teams connect customer discovery to product and go-to-market decisions.">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <link rel="canonical" href="https://skipperchongwarson.com/speaks/">
 
@@ -13,7 +13,7 @@
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="Skipper Chong Warson" />
   <meta property="og:title" content="Speaker bios and headshot • Skipper Chong Warson" />
-  <meta property="og:description" content="Short, medium, and long bios for product and design leader Skipper Chong Warson, plus a downloadable headshot." />
+  <meta property="og:description" content="Speaker bios and a downloadable headshot for Skipper Chong Warson, a product/design strategist, customer discovery advisor, and podcast host." />
   <meta property="og:image" content="https://skipperchongwarson.com/img/items/screenshots/speaker-og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -23,7 +23,7 @@
   <meta name="twitter:site" content="@skippercwarson" />
   <meta name="twitter:creator" content="@skippercwarson" />
   <meta name="twitter:title" content="Speaker bios and headshot • Skipper Chong Warson" />
-  <meta name="twitter:description" content="Short, medium, and long bios for product and design leader Skipper Chong Warson, plus a downloadable headshot." />
+  <meta name="twitter:description" content="Speaker bios and a downloadable headshot for Skipper Chong Warson, a product/design strategist, customer discovery advisor, and podcast host." />
   <meta name="twitter:image" content="https://skipperchongwarson.com/img/items/screenshots/speaker-og.jpg" />
   <meta name="twitter:image:alt" content="Speaker bio introduction beside a headshot of Skipper Chong Warson, over a photo of a conference audience" />
 
@@ -121,11 +121,11 @@
 		    </div>
 		    <div class="col-12 col-md-7 text-left order-md-1">
 		      <div class="title-desc">
-		        <h6 class="display-4 display-title home-title anim-1">Product and design leader, strategist, facilitator, and podcaster</h6>
+		        <h6 class="display-4 display-title home-title anim-1">Product/design strategist, go-to-market & product-market fit advisor, and podcast host</h6>
 		        <h1 class="anim-1">Speaker bio</h1>
-		        <p class="anim-2 home-desc">I work with teams when customer and stakeholder evidence is messy, incomplete, or pulling people toward different conclusions. I help turn it into a clearer product, service, or strategic decision, and I get into the details when that is where the outcome can change.</p>
-		        <p class="anim-2 home-desc">Today, through <a href="https://howthisworks.co/">How This Works co</a>, I focus more narrowly on founding teams approaching consequential product or go-to-market decisions. I bring the people making the decision closer to direct customer evidence so they can hear the same customers, compare interpretations, and make the next call together.</p>
-		        <p class="anim-2 home-desc">Below are bios written in the third person for ease of copying and pasting by publications, conferences, and other media. My <a href="/resume.pdf">resume is here</a>.</p>
+		        <p class="anim-2 home-desc">There are three core questions in any business: who are you building for, what to build, and how to position it. Over 15+ years, I’ve built products from 0-to-1, designed services, led design teams, and helped organizations connect customer and market evidence to product and business decisions.</p>
+		        <p class="anim-2 home-desc">Through <a href="https://howthisworks.co/">How This Works co</a>, I help early stage founding teams work toward product-market fit. When sales stall, customers leave, or the team is debating its next product or go-to-market move, I bring the decision-makers into the same live customer conversations. Together, we work out what that evidence means for where to focus next.</p>
+		        <p class="anim-2 home-desc">Short, medium, and long third-person bios are below for event organizers, publications, and media. For speaking inquiries, <a href="mailto:iam@skipperchongwarson.com">email me</a>. My <a href="/resume.pdf">resume is here</a>.</p>
 		      </div>
 		    </div>
 		  </div>
@@ -147,12 +147,12 @@
             <div class="col-12 col-md-9 text-left">
               <div class="title-desc">
                 <h2 class="display-4 display-title home-title anim-1">Short bio</h2>
-                <p class="anim-2 home-desc">Skipper Chong Warson is a product and design leader, strategist, facilitator, and founder of How This Works co. For 15+ years, he has helped teams turn messy customer and stakeholder evidence into clearer product, service, and strategic decisions.</p>
-                <p class="anim-2 home-desc">His work spans startups, product studios, and complex organizations, including founding roles at Sesame and Shep and leadership roles at thoughtbot and SoftServe. Today, through How This Works co, he works with founding teams approaching consequential product or go-to-market decisions, bringing the people making the decision closer to direct customer evidence.</p>
-                <p class="anim-2 home-desc">He also hosts the How This Works show.</p>
+				<p class="anim-2 home-desc">Skipper Chong Warson is a product/design strategist, customer discovery advisor, and founder of How This Works co. He helps early stage founding teams work toward product-market fit by figuring out who to build for, what to build, and how to position it.</p>
+				<p class="anim-2 home-desc">His 15+ years of experience span startup product development, enterprise strategy consulting, service design at Fjord (Accenture), and design leadership at thoughtbot and SoftServe.</p>
+				<p class="anim-2 home-desc">He also hosts and independently produces the How This Works show.</p>
 
                 <script type="application/ld+json">
-                {"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://skipperchongwarson.com/speaks/","url":"https://skipperchongwarson.com/speaks/","name":"Speaker bio and headshot","mainEntity":{"@id":"https://skipperchongwarson.com/#person"}},{"@type":"Person","@id":"https://skipperchongwarson.com/#person","name":"Skipper Chong Warson","url":"https://skipperchongwarson.com/","email":"iam@skipperchongwarson.com","jobTitle":["Product and design leader","Principal advisor, founder"],"description":"Skipper Chong Warson is a product and design leader, strategist, facilitator, and founder of How This Works co. For 15+ years, he has helped teams turn messy customer and stakeholder evidence into clearer product, service, and strategic decisions.","image":"https://skipperchongwarson.com/img/Skipper-headshot.jpg","worksFor":{"@id":"https://howthisworks.co/#organization"},"knowsAbout":["Product strategy","Service design","Customer discovery","Product design","Facilitation","Design leadership"],"sameAs":["https://www.linkedin.com/in/skipperchongwarson/","https://skipperchongwarson.medium.com/","https://speakerdeck.com/skipperchong","https://www.instagram.com/skipperchong/"]},{"@type":"Organization","@id":"https://howthisworks.co/#organization","name":"How This Works co","url":"https://howthisworks.co/","description":"Skipper Chong Warson's practice for founding teams approaching consequential product or go-to-market decisions. Decision-makers hear directly from customers and interpret the evidence together, giving the team a clearer basis for deciding which customer and problem should guide the next bet.","founder":{"@id":"https://skipperchongwarson.com/#person"},"sameAs":["https://www.youtube.com/@HowThisWorksco"]}]}
+                {"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://skipperchongwarson.com/speaks/","url":"https://skipperchongwarson.com/speaks/","name":"Speaker bio and headshot","mainEntity":{"@id":"https://skipperchongwarson.com/#person"}},{"@type":"Person","@id":"https://skipperchongwarson.com/#person","name":"Skipper Chong Warson","url":"https://skipperchongwarson.com/","email":"iam@skipperchongwarson.com","jobTitle":["product/design strategist","Customer discovery advisor","Founder, How This Works co"],"description":"Skipper Chong Warson is a product/design strategist and founder of How This Works co. He helps early stage founding teams work toward product-market fit by bringing them into live customer conversations to figure out who to build for, what to build, and how to position it.","image":"https://skipperchongwarson.com/img/Skipper-headshot.jpg","worksFor":{"@id":"https://howthisworks.co/#organization"},"knowsAbout":["Product strategy","Service design","Customer discovery","Product design","Facilitation","Design leadership"],"sameAs":["https://www.linkedin.com/in/skipperchongwarson/","https://skipperchongwarson.medium.com/","https://speakerdeck.com/skipperchong","https://www.instagram.com/skipperchong/"]},{"@type":"Organization","@id":"https://howthisworks.co/#organization","name":"How This Works co","url":"https://howthisworks.co/","description":"How This Works co helps early stage founding teams with a product in market work toward product-market fit by connecting customer evidence to audience, positioning, product, and go-to-market decisions. Decision-makers hear directly from customers through Bullseye Customer Sprints and Listening Cycles and make sense of the evidence together.","founder":{"@id":"https://skipperchongwarson.com/#person"},"sameAs":["https://www.youtube.com/@HowThisWorksco"]}]}
                 </script>
               </div>
             </div>
@@ -175,11 +175,10 @@
             <div class="col-12 col-md-9 text-left">
               <div class="title-desc">
                 <h2 class="display-4 display-title mb-4 anim-1">Medium bio</h2>
-                <p class="anim-2">Skipper Chong Warson is a product and design leader, strategist, facilitator, and founder of How This Works co. For 15+ years, he has helped teams turn messy customer and stakeholder evidence into clearer product, service, and strategic decisions.</p>
-                <p class="anim-2">He has worked across early-stage products, product studios, service design, enterprise consulting, and fractional leadership. His work spans customer discovery, product and service strategy, design leadership, facilitation, and implementation, and he is comfortable moving from strategic direction into the details of a workflow, prototype, or team practice when that is where the outcome can change.</p>
-                <p class="anim-2">Earlier roles include founding design roles at Sesame and Shep, service-design work at Fjord, studio leadership at thoughtbot, and regional design leadership at SoftServe, where he built and managed a distributed 12-person practice.</p>
-                <p class="anim-2">Today, through How This Works co, he works more narrowly with founding teams approaching consequential product or go-to-market decisions. Rather than hand off another interpretation of the customer, he often brings decision-makers into live customer conversations so the team can compare what it expected with what customers actually describe, choose, avoid, or struggle with.</p>
-                <p class="anim-2">He also hosts the How This Works show.</p>
+				<p class="anim-2">Skipper Chong Warson is a product/design strategist, customer discovery advisor, and founder of How This Works co. He helps early stage founding teams work toward product-market fit by figuring out who to build for, what to build, and how to position it.</p>
+				<p class="anim-2">Through How This Works co, he has developed and delivered 13 Bullseye Customer Sprints and three follow-on Listening Cycles, bringing decision-makers into live customer interviews to shape product and go-to-market decisions.</p>
+				<p class="anim-2">Over 15+ years, he has worked across early stage product development, enterprise strategy consulting, service design, facilitation, and design leadership. His experience includes Fjord (Accenture), Sesame, Shep, thoughtbot, SoftServe, and serving as fractional chief product officer at Karmascore.</p>
+				<p class="anim-2">Skipper hosts and independently produces the How This Works show, mentors startup founders, and has coached more than 50 product professionals and founders.</p>
               </div>
             </div>
           </div>
@@ -201,13 +200,13 @@
             <div class="col-12 col-md-9 text-left">
               <div class="title-desc">
                 <h2 class="display-4 display-title mb-4 anim-1">Long bio</h2>
-                <p class="anim-2">Skipper Chong Warson is a product and design leader, strategist, facilitator, and founder of How This Works co. For 15+ years, he has helped teams turn messy customer and stakeholder evidence into clearer product, service, and strategic decisions.</p>
-                <p class="anim-2">His work spans startups, product studios, service design, enterprise consulting, and fractional leadership. He has shaped products and services from early discovery through delivery, built and led design teams, facilitated strategic work with executives and cross-functional groups, and worked directly in the details of workflows, prototypes, research, and operating practices when that is where the outcome can change.</p>
-                <p class="anim-2">A recurring pattern across that work is that teams rarely lack information. More often, the evidence is scattered, incomplete, or interpreted differently by the people responsible for the decision. Skipper helps make those assumptions visible, bring the relevant customer and stakeholder evidence closer to the team, and work out what it means for the next product, service, or strategic call.</p>
-                <p class="anim-2">Today, through How This Works co, he focuses more narrowly on founding teams approaching consequential product or go-to-market decisions. The team may already have customers, sales calls, analytics, support tickets, and strong opinions, but still need to know whether its customer story is sturdy enough to guide the next bet.</p>
-                <p class="anim-2">His method is deliberately participatory. He helps the team make the customer hypothesis explicit, recruit the right people, hear from customers without turning discovery into a pitch, and interpret the evidence together. The point is not a research report for its own sake. It is a clearer basis for deciding which customer and problem should guide product, positioning, roadmap, hiring, or go-to-market work.</p>
-                <p class="anim-2">Skipper has held founding design roles at Sesame and Shep, worked in service design at Fjord, helped lead thoughtbot’s San Francisco studio, and later built and managed a distributed 12-person design practice at SoftServe generating $2.1M in annual billable work. His project work spans developer tools, healthcare, travel, energy, financial services, and enterprise operations.</p>
-                <p class="anim-2">He also hosts the How This Works show, an interview series about what people actually do, how they work, and what changed along the way.</p>
+                <p class="anim-2">Skipper Chong Warson is a product/design strategist, customer discovery advisor, and founder of How This Works co. He helps early stage founding teams work toward product-market fit by figuring out who to build for, what to build, and how to position it. He works with teams when customers are hard to win or retain, or the next product or go-to-market decision needs stronger customer evidence.</p>
+                <p class="anim-2">Through How This Works co, he has developed and delivered 13 Bullseye Customer Sprints, three follow-on Listening Cycles, and 10 other client projects. He brings founders, product leaders, and engineers into live customer interviews and debriefs so they can decide where to focus based on what they’ve heard together.</p>
+                <p class="anim-2">For Replay, he led five customer-hypothesis cycles, including 34 structured interviews within nearly 50 customer conversations, helping the team narrow its audience, positioning, and product direction. He also builds AI-assisted research archives that let teams trace findings back to source evidence.</p>
+                <p class="anim-2">Over 15+ years, Skipper has worked across early stage product development, enterprise strategy consulting, service design, facilitation, design leadership, and organizational change. He moves between strategic decisions about where to invest and the hands-on work of research, workflows, prototypes, and implementation.</p>
+                <p class="anim-2">He worked in service design at Fjord (Accenture), was the first in-house design lead at Sesame, and served as fractional product/design lead at Shep through its shift to enterprise travel and acquisition by Flight Centre. At Karmascore, he served as fractional chief product officer, advising the founding team on customer strategy, roadmap priorities, and AI-enabled product development.</p>
+                <p class="anim-2">At thoughtbot, he helped lead a 20-person product development studio. As SoftServe’s Americas regional design director, he led a distributed 12-person practice generating $2.1M in annual billable work and directed an 18-month program helping Duke Energy prioritize investment across 70+ emerging-technology initiatives.</p>
+                <p class="anim-2">Skipper hosts and independently produces the How This Works show, mentors startup founders through Startup Grind, Entrepreneurs Roundtable Accelerator (ERA), Plug and Play, and Venture Mechanics, has coached more than 50 product professionals and founders, and serves on the board of ReCity Labs.</p>
               </div>
             </div>
           </div>
